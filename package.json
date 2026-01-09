@@ -1,0 +1,30 @@
+{
+  "name": "yiwen-zhang-|-quantitative-ux-researcher",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "generate-posts": "node scripts/generate-posts.js",
+    "watch-posts": "node scripts/watch-posts.js",
+    "dev": "npm run generate-posts && vite",
+    "dev:watch": "npm run watch-posts & vite",
+    "build": "npm run generate-posts && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.400.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^6.26.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "chokidar": "^5.0.0",
+    "gray-matter": "^4.0.3",
+    "reading-time": "^1.5.0",
+    "typescript": "~5.2.2",
+    "vite": "^4.5.3"
+  }
+}
